@@ -1,0 +1,7 @@
+{
+  "name": "Lisos by Jú | Alisado Capilar Sin Formol",
+  "description": "Sitio web y plataforma oficial de Lisos by Jú (@lisosbyju). Alisado premium 100% sin formol, 4 meses de duración, fototerapia ultravioleta y diagnóstico capilar interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

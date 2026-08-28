@@ -1,0 +1,6 @@
+resource_group_name = "rg-lisosbyju"
+location            = "eastus2"
+app_name            = "lisosbyju-web"
+acr_name_prefix     = "acrlisosbyju"
+environment         = "production"
+# gemini_api_key    = "sua_chave_gemini_aqui"
